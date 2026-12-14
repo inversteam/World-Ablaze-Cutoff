@@ -1,0 +1,246 @@
+diff -urN -x .DS_Store code26/wa_1946_cutoff_211/common/ai_equipment/USA_naval.txt code27/wa_1946_cutoff_211/common/ai_equipment/USA_naval.txt
+--- code26/wa_1946_cutoff_211/common/ai_equipment/USA_naval.txt	2026-12-13 16:55:43
++++ code27/wa_1946_cutoff_211/common/ai_equipment/USA_naval.txt	2026-12-14 00:36:08
+@@ -2154,7 +2154,7 @@
+ 	}
+ 
+ 	roles = {
+-		naval_carrier
++		naval_carrier_light
+ 	}
+ 
+ 	priority = {
+diff -urN -x .DS_Store code26/wa_1946_cutoff_211/common/ai_strategy/USA.txt code27/wa_1946_cutoff_211/common/ai_strategy/USA.txt
+--- code26/wa_1946_cutoff_211/common/ai_strategy/USA.txt	2026-12-13 16:55:43
++++ code27/wa_1946_cutoff_211/common/ai_strategy/USA.txt	2026-12-14 00:36:08
+@@ -52,7 +52,7 @@
+ 	ai_strategy = {
+ 		type = role_ratio
+ 		id = armor
+-		value = 24
++		value = 28
+ 	}
+ 
+ 	ai_strategy = {
+@@ -3240,7 +3240,7 @@
+ 	ai_strategy = {
+ 		type = template_prio
+ 		id = medium_armor
+-		value = 60
++		value = 72
+ 	}
+ 
+ 	ai_strategy = {
+@@ -3264,7 +3264,7 @@
+ 	ai_strategy = {
+ 		type = template_prio
+ 		id = infantry
+-		value = 10
++		value = 22
+ 	}
+ 
+ 	ai_strategy = {
+@@ -3463,6 +3463,17 @@
+ 	}
+ 	ai_strategy = { type = role_ratio id = naval_submarine value = 80 }
+ 	ai_strategy = { type = unit_ratio id = submarine value = 65 }
++}
++
++wa270_USA_light_decks = {
++    allowed = { original_tag = USA }
++    enable = {
++        is_ai = yes has_war = yes has_capitulated = no
++        date > 1942.12.31 has_tech = usa_light_carrier_5
++    }
++    abort_when_not_enabled = yes
++    ai_strategy = { type = role_ratio id = naval_carrier value = -18 }
++    ai_strategy = { type = role_ratio id = naval_carrier_light value = 18 }
+ }
+ 
+ USA_build_screens_first = {
+diff -urN -x .DS_Store code26/wa_1946_cutoff_211/common/ai_strategy/World_Ablaze_production_air_strategies.txt code27/wa_1946_cutoff_211/common/ai_strategy/World_Ablaze_production_air_strategies.txt
+--- code26/wa_1946_cutoff_211/common/ai_strategy/World_Ablaze_production_air_strategies.txt	2026-12-13 16:55:43
++++ code27/wa_1946_cutoff_211/common/ai_strategy/World_Ablaze_production_air_strategies.txt	2026-12-14 00:36:08
+@@ -877,5 +877,5 @@
+  allowed = { original_tag = USA }
+  enable = { has_war = yes has_country_flag = WORLD_ABLAZE_PRODUCTION_transport_flag }
+  abort_when_not_enabled = yes
+- ai_strategy = { type = equipment_variant_production_factor id = transport_plane_equipment value = 24 }
++ ai_strategy = { type = equipment_variant_production_factor id = transport_plane_equipment value = 4 }
+ }
+diff -urN -x .DS_Store code26/wa_1946_cutoff_211/common/ai_strategy/World_Ablaze_production_ground_strategies.txt code27/wa_1946_cutoff_211/common/ai_strategy/World_Ablaze_production_ground_strategies.txt
+--- code26/wa_1946_cutoff_211/common/ai_strategy/World_Ablaze_production_ground_strategies.txt	2026-12-13 16:55:43
++++ code27/wa_1946_cutoff_211/common/ai_strategy/World_Ablaze_production_ground_strategies.txt	2026-12-14 00:36:08
+@@ -965,6 +965,19 @@
+ 	}
+ }
+ 
++wa270_USA_medium_series = {
++    allowed = { original_tag = USA }
++    enable = {
++        is_ai = yes has_war = yes has_capitulated = no
++        date > 1941.12.31 date < 1944.1.1
++        num_of_military_factories > 479
++        has_template = "US Medium Tank Division"
++        NOT = { has_equipment = { medium_tank_chassis > 1500 } }
++    }
++    abort_when_not_enabled = yes
++    ai_strategy = { type = equipment_production_min_factories_archetype id = medium_tank_chassis value = 8 }
++}
++
+ WA_USA_ground_production_strategy_very_late = {
+ 	allowed = {
+ 		original_tag = USA
+diff -urN -x .DS_Store code26/wa_1946_cutoff_211/common/ai_strategy/zz_wa1946_airborne_raids.txt code27/wa_1946_cutoff_211/common/ai_strategy/zz_wa1946_airborne_raids.txt
+--- code26/wa_1946_cutoff_211/common/ai_strategy/zz_wa1946_airborne_raids.txt	2026-12-05 21:56:43
++++ code27/wa_1946_cutoff_211/common/ai_strategy/zz_wa1946_airborne_raids.txt	2026-12-14 00:36:08
+@@ -24,7 +24,7 @@
+ # Transport aircraft must be available in the stockpile before a Pathfinder raid can be created.
+ wa243_allied_airborne_transport_reserve = {
+     allowed = { is_ai = yes OR = { original_tag = ENG original_tag = USA } has_dlc = "Gotterdammerung" }
+-    enable = { is_historical_focus_on = yes has_war_with = GER date > 1943.6.30 date < 1944.8.1 }
++    enable = { is_historical_focus_on = yes has_war_with = GER date > 1943.6.30 date < 1944.8.1 NOT = { original_tag = USA has_country_flag = wa270_transport_surplus } }
+     abort_when_not_enabled = yes
+     ai_strategy = { type = equipment_production_min_factories_archetype id = transport_plane_equipment value = 1 }
+     ai_strategy = { type = equipment_variant_production_factor id = transport_plane_equipment value = 100 }
+diff -urN -x .DS_Store code26/wa_1946_cutoff_211/common/on_actions/zz_wa270_control_telemetry.txt code27/wa_1946_cutoff_211/common/on_actions/zz_wa270_control_telemetry.txt
+--- code26/wa_1946_cutoff_211/common/on_actions/zz_wa270_control_telemetry.txt	1970-01-01 03:00:00
++++ code27/wa_1946_cutoff_211/common/on_actions/zz_wa270_control_telemetry.txt	2026-12-14 00:36:08
+@@ -0,0 +1,22 @@
++on_actions = {
++ on_monthly_SOV = { effect = {
++  if = {
++   limit = { has_war_with = GER }
++   if = { limit = { has_variable = wa292_stability_budget } log = "WA270 SOV budget=[?wa292_stability_budget] F=[?ASG_military_score_modifier]" }
++   if = { limit = { has_stability < 0.50 } log = "WA270 SOV stability LT50" }
++   else_if = { limit = { has_stability < 0.55 } log = "WA270 SOV stability 50-55" }
++   else_if = { limit = { has_stability < 0.61 } log = "WA270 SOV stability 55-61" }
++   else = { log = "WA270 SOV stability GE61" }
++   if = { limit = { has_war_support > 0.65 } log = "WA270 SOV support GT65" }
++   else_if = { limit = { has_war_support > 0.40 } log = "WA270 SOV support GT40 LE65" }
++   else = { log = "WA270 SOV support LE40" }
++  }
++ } }
++ on_monthly_USA = { effect = {
++  if = { limit = { is_ai = yes has_war = yes }
++   set_temp_variable = { wa270_cargo = num_equipment@transport_plane_equipment }
++   set_temp_variable = { wa270_medium = num_equipment@medium_tank_chassis }
++   log = "WA270 USA transport=[?wa270_cargo] medium=[?wa270_medium]"
++  }
++ } }
++}
+diff -urN -x .DS_Store code26/wa_1946_cutoff_211/common/on_actions/zz_wa292_control.txt code27/wa_1946_cutoff_211/common/on_actions/zz_wa292_control.txt
+--- code26/wa_1946_cutoff_211/common/on_actions/zz_wa292_control.txt	2026-12-13 05:56:52
++++ code27/wa_1946_cutoff_211/common/on_actions/zz_wa292_control.txt	2026-12-14 00:36:08
+@@ -41,14 +41,24 @@
+    }
+   }
+   if = {
+-   limit = { has_war_with = GER date > 1941.12.31 has_stability < 0.50
++   limit = { has_war_with = GER date > 1941.12.31 has_capitulated = no
++    # Reuse the 23 one-time loss allowances. Never pay on recapture.
++    OR = {
++     AND = { date < 1943.1.1 has_stability < 0.50 }
++     AND = { date > 1942.12.31 has_war_support > 0.40 has_stability < 0.55 }
++     AND = { date > 1943.12.31 has_war_support > 0.65 has_stability < 0.61 }
++    }
+     has_country_flag = holds_moscow controls_state = 219 controls_province = 6380
+     NOT = { has_country_flag = wa292_recovery_wait }
+     has_variable = wa292_stability_budget check_variable = { wa292_stability_budget > 0 }
+    }
+    add_stability = 0.01
+    subtract_from_variable = { wa292_stability_budget = 1 }
+-   set_country_flag = { flag = wa292_recovery_wait days = 27 value = 1 }
++   if = {
++    limit = { has_stability > 0.50 }
++    set_country_flag = { flag = wa292_recovery_wait days = 55 value = 1 }
++   }
++   else = { set_country_flag = { flag = wa292_recovery_wait days = 27 value = 1 } }
+    log = "WA292 SOV stability recovery remaining=[?wa292_stability_budget]"
+   }
+  } }
+diff -urN -x .DS_Store code26/wa_1946_cutoff_211/common/scripted_effects/WA_production_strategy_effects.txt code27/wa_1946_cutoff_211/common/scripted_effects/WA_production_strategy_effects.txt
+--- code26/wa_1946_cutoff_211/common/scripted_effects/WA_production_strategy_effects.txt	2026-12-13 16:55:43
++++ code27/wa_1946_cutoff_211/common/scripted_effects/WA_production_strategy_effects.txt	2026-12-14 00:36:08
+@@ -47,7 +47,14 @@
+ 						tag = USA
+ 						has_war = yes
+ 						date > 1941.12.31
+-						check_variable = { num_deployed_planes_with_type@small_fighter_airframe < 3500 }
++						OR = {
++                            check_variable = { num_deployed_planes_with_type@small_fighter_airframe < 3500 }
++                            AND = {
++                                is_ai = yes date > 1942.12.31 has_war_with = GER
++                                check_variable = { num_deployed_planes_with_type@small_fighter_airframe < 5500 }
++                                NOT = { has_equipment = { small_fighter_airframe > 1200 } }
++                            }
++                        }
+ 					}
+ 				}
+ 			}
+@@ -86,7 +93,14 @@
+ 						tag = USA
+ 						has_war = yes
+ 						date > 1941.12.31
+-						check_variable = { num_deployed_planes_with_type@small_fighter_airframe < 3500 }
++						OR = {
++                            check_variable = { num_deployed_planes_with_type@small_fighter_airframe < 3500 }
++                            AND = {
++                                is_ai = yes date > 1942.12.31 has_war_with = GER
++                                check_variable = { num_deployed_planes_with_type@small_fighter_airframe < 5500 }
++                                NOT = { has_equipment = { small_fighter_airframe > 1200 } }
++                            }
++                        }
+ 					}
+ 				}
+ 			}
+@@ -931,7 +945,13 @@
+ 						AND = {
+ 							tag = USA
+ 							OR = { has_tech = usa_cv_fighter_2 has_tech = usa_cv_fighter_ad_tech_2 }
+-							check_variable = { num_deployed_planes_with_type@cv_small_fighter_airframe < 1200 }
++							OR = {
++                                check_variable = { num_deployed_planes_with_type@cv_small_fighter_airframe < 1200 }
++                                AND = {
++                                    is_ai = yes has_navy_size = { archetype = ship_hull_carrier size > 30 }
++                                    check_variable = { num_deployed_planes_with_type@cv_small_fighter_airframe < 1800 }
++                                }
++                            }
+ 						}
+ 						AND = {
+ 							tag = ENG
+@@ -954,9 +974,23 @@
+ 	}
+ 
+ 	########################## Transport ##########################
++    # WA 2.7. USA AI only. Hysteresis uses the stock of this archetype.
++    if = {
++        limit = { original_tag = USA is_ai = yes }
++        if = {
++            limit = { NOT = { has_country_flag = wa270_transport_surplus } has_equipment = { transport_plane_equipment > 4000 } }
++            set_country_flag = wa270_transport_surplus
++        }
++        else_if = {
++            limit = { has_country_flag = wa270_transport_surplus NOT = { has_equipment = { transport_plane_equipment > 1500 } } }
++            clr_country_flag = wa270_transport_surplus
++        }
++    }
+ 
++
+ 	if = {
+ 		limit = {
++            NOT = { is_ai = yes original_tag = USA has_country_flag = wa270_transport_surplus }
+             OR = {
+                 AND = { original_tag = GER has_completed_focus = GER_fallschirmjager date < 1941.9.1 }
+                 AND = {
+diff -urN -x .DS_Store code26/wa_1946_cutoff_211/descriptor.mod code27/wa_1946_cutoff_211/descriptor.mod
+--- code26/wa_1946_cutoff_211/descriptor.mod	2026-12-13 17:12:24
++++ code27/wa_1946_cutoff_211/descriptor.mod	2026-12-14 00:36:08
+@@ -1,5 +1,5 @@
+-name="World Ablaze — 1946 Cutoff 2.6"
+-version="2.6.0"
++name="World Ablaze — 1946 Cutoff 2.7"
++version="2.7.0"
+ supported_version="1.19.*"
+ dependencies={ "World Ablaze (9.6)" }
+ tags={ "Balance" "Technologies" }

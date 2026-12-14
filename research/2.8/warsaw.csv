@@ -1,0 +1,501 @@
+﻿run,date,state,name,control,flags,SOV_flags,SOV,POL,GER,USA,ENG,v
+0b657a11,1944-04,10,Warszawa,RPO,,,0,0,0,0,0,27
+0b657a11,1944-05,10,Warszawa,RPO,,,0,0,0,0,0,27
+0b657a11,1944-06,10,Warszawa,RPO,,,0,0,0,0,0,27
+0b657a11,1944-07,10,Warszawa,RPO,,,0,0,0,0,0,27
+0b657a11,1944-09,10,Warszawa,RPO,,,0,0,0,0,0,27
+0b657a11,1944-10,10,Warszawa,RPO,,,0,0,0,0,0,27
+0b657a11,1944-11,10,Warszawa,RPO,,,0,0,0,0,0,27
+0b657a11,1944-12,10,Warszawa,POL,wa251_live_pocket wa251_rising_recorded wa251_rising_site,,0,2,1,0,0,27
+0b657a11,1945-01,10,Warszawa,POL,wa251_live_pocket wa251_rising_recorded wa251_rising_site,,0,2,1,0,0,27
+0b657a11,1945-02,10,Warszawa,POL,wa251_live_pocket wa251_rising_recorded wa251_rising_site,wa268_vistula_diagnosed wa267_vistula_active wa21_vistula_active wa267_vistula_try1 wa267_vistula_running,0,0,2,0,0,27
+0b657a11,1945-03,10,Warszawa,POL,wa251_live_pocket wa251_rising_recorded,wa268_vistula_diagnosed wa267_vistula_rest wa267_vistula_try1,0,1,3,0,0,27
+0b657a11,1945-04,10,Warszawa,POL,wa251_live_pocket wa251_rising_recorded,wa268_vistula_diagnosed wa267_vistula_rest wa267_vistula_try1 wa267_vistula_try2,0,1,2,0,0,27
+0b657a11,1945-05,10,Warszawa,POL,wa251_live_pocket wa251_rising_recorded,wa268_vistula_diagnosed wa21_berlin_active wa267_vistula_try2 wa267_vistula_try1 wa21_vistula_active wa268_berlin_diagnosed wa273_berlin_fallback wa273_berlin_target_66 wa267_berlin_try1 wa267_berlin_running wa267_berlin_active wa273_vistula_fallback wa273_vistula_target_10 wa267_vistula_try3 wa267_vistula_running wa267_vistula_active,0,0,3,0,0,27
+0b657a11,1945-06,10,Warszawa,POL,wa251_live_pocket wa251_rising_recorded,wa268_vistula_diagnosed wa267_vistula_try2 wa267_vistula_try1 wa267_vistula_rest wa268_berlin_diagnosed wa267_berlin_rest wa267_berlin_try1 wa267_vistula_try3,0,0,3,0,0,27
+0b657a11,1945-07,10,Warszawa,POL,wa251_live_pocket wa251_rising_recorded,wa268_vistula_diagnosed wa267_berlin_active wa267_vistula_try2 wa267_vistula_try1 wa268_berlin_diagnosed wa267_berlin_running wa267_berlin_try1 wa267_vistula_try3 wa21_berlin_active wa273_berlin_fallback wa273_berlin_target_63 wa267_berlin_try2,0,0,3,0,0,27
+3b2e1916,1944-04,10,Warszawa,RPO,,,0,0,0,0,0,26
+3b2e1916,1944-05,10,Warszawa,RPO,,,0,0,0,0,0,26
+3b2e1916,1944-06,10,Warszawa,RPO,,,0,0,0,0,0,26
+3b2e1916,1944-07,10,Warszawa,RPO,,,0,0,0,0,0,26
+3b2e1916,1944-08,10,Warszawa,RPO,,,0,0,0,0,0,26
+3b2e1916,1944-09,10,Warszawa,POL,wa251_live_pocket wa251_rising_recorded wa251_rising_site,,0,0,0,0,0,26
+3b2e1916,1944-10,10,Warszawa,POL,wa251_live_pocket wa251_rising_recorded wa251_rising_site,,0,0,0,0,0,26
+3b2e1916,1944-11,10,Warszawa,POL,wa251_live_pocket wa251_rising_recorded,,0,0,0,0,0,26
+3b2e1916,1944-12,10,Warszawa,POL,wa251_live_pocket wa251_rising_recorded,,0,0,0,0,0,26
+3b2e1916,1945-01,10,Warszawa,POL,wa251_live_pocket wa251_rising_recorded,,0,0,0,0,0,26
+3b2e1916,1945-02,10,Warszawa,POL,wa251_live_pocket wa251_rising_recorded,wa267_vistula_active wa21_vistula_active wa268_vistula_diagnosed wa267_vistula_try1 wa267_vistula_running,0,0,0,0,0,26
+3b2e1916,1945-03,10,Warszawa,POL,wa251_live_pocket wa251_rising_recorded,wa267_vistula_try1 wa267_vistula_rest wa268_vistula_diagnosed,0,1,1,0,0,26
+3b2e1916,1945-04,10,Warszawa,POL,wa251_live_pocket wa251_rising_recorded,wa267_vistula_try2 wa267_vistula_try1 wa268_vistula_diagnosed wa267_vistula_rest,0,2,0,0,0,26
+541c5770,1944-04,10,Warszawa,RPO,wa251_wait_started wa251_pre_hold,,0,0,0,0,0,27
+541c5770,1944-05,10,Warszawa,RPO,wa251_wait_started wa251_pre_hold,,0,0,0,0,0,27
+541c5770,1944-06,10,Warszawa,RPO,wa251_wait_started wa251_pre_hold,,0,0,0,0,0,27
+541c5770,1944-08,10,Warszawa,RPO,wa251_wait_started wa251_pre_hold wa251_wait_clock,,0,0,0,0,0,27
+541c5770,1944-09,10,Warszawa,RPO,wa251_wait_started wa251_rising_recorded wa251_wait_clock wa251_recovery_hold,,0,0,5,0,0,27
+541c5770,1944-10,10,Warszawa,RPO,wa251_wait_started wa251_rising_recorded wa251_wait_clock,,0,0,9,0,0,27
+541c5770,1944-11,10,Warszawa,SOV,wa251_wait_started wa251_rising_recorded wa251_wait_clock,,0,0,0,0,0,27
+541c5770,1944-12,10,Warszawa,SOV,wa251_wait_started wa251_rising_recorded wa251_wait_clock,,0,0,0,0,0,27
+541c5770,1945-01,10,Warszawa,SOV,wa251_wait_started wa251_rising_recorded wa251_wait_clock,,0,0,0,0,0,27
+541c5770,1945-02,10,Warszawa,SOV,wa251_wait_started wa251_rising_recorded wa251_wait_clock,wa268_vistula_diagnosed,0,0,0,0,0,27
+541c5770,1945-03,10,Warszawa,SOV,wa251_wait_started wa251_rising_recorded wa251_wait_clock,wa268_vistula_diagnosed,0,0,0,0,0,27
+8375b8cc,1944-04,10,Warszawa,RPO,wa251_wait_started wa251_pre_hold,,0,0,0,0,0,27
+8375b8cc,1944-05,10,Warszawa,RPO,wa251_wait_started wa251_pre_hold,,0,0,0,0,0,27
+8375b8cc,1944-06,10,Warszawa,RPO,wa251_wait_started wa251_pre_hold,,0,0,0,0,0,27
+8375b8cc,1944-07,10,Warszawa,RPO,wa251_wait_started wa251_pre_hold,,0,0,0,0,0,27
+8375b8cc,1944-08,10,Warszawa,RPO,wa251_wait_started wa251_pre_hold wa251_wait_clock,,0,0,0,0,0,27
+8375b8cc,1944-09,10,Warszawa,RPO,wa251_wait_started wa251_rising_recorded wa251_wait_clock wa251_recovery_hold,,0,0,0,0,0,27
+8375b8cc,1944-10,10,Warszawa,RPO,wa251_wait_started wa251_rising_recorded wa251_wait_clock wa251_recovery_hold,,0,0,0,0,0,27
+8375b8cc,1944-11,10,Warszawa,RPO,wa251_wait_started wa251_rising_recorded wa251_wait_clock,,0,0,0,0,0,27
+8375b8cc,1944-12,10,Warszawa,RPO,wa251_wait_started wa251_rising_recorded wa251_wait_clock,,0,0,0,0,0,27
+8375b8cc,1945-01,10,Warszawa,RPO,wa251_wait_started wa251_rising_recorded wa251_wait_clock,,0,0,18,0,0,27
+8375b8cc,1945-02,10,Warszawa,RPO,wa251_wait_started wa251_rising_recorded wa251_wait_clock,wa268_vistula_diagnosed wa267_vistula_try1 wa267_vistula_running wa267_vistula_active wa21_vistula_active,12,0,8,0,0,27
+8375b8cc,1945-03,10,Warszawa,SOV,wa251_wait_started wa251_rising_recorded wa251_wait_clock,wa268_vistula_diagnosed wa267_vistula_rest wa267_vistula_try1,0,0,0,0,0,27
+8375b8cc,1945-04,10,Warszawa,SOV,wa251_wait_started wa251_rising_recorded wa251_wait_clock,wa268_vistula_diagnosed wa267_vistula_try1,0,0,0,0,0,27
+c32b4ac4,1944-04,10,Warszawa,RPO,wa251_wait_started wa251_pre_hold,,0,0,3,0,0,26
+c32b4ac4,1944-05,10,Warszawa,RPO,wa251_wait_started wa251_pre_hold,,0,0,4,0,0,26
+c32b4ac4,1944-06,10,Warszawa,RPO,wa251_wait_started wa251_pre_hold,,0,0,4,0,0,26
+c32b4ac4,1944-07,10,Warszawa,RPO,wa251_wait_started wa251_pre_hold,,0,0,3,0,0,26
+c32b4ac4,1944-08,10,Warszawa,RPO,wa251_wait_started wa251_pre_hold wa251_wait_clock,,0,0,5,0,0,26
+c32b4ac4,1944-09,10,Warszawa,RPO,wa251_wait_started wa251_rising_recorded wa251_wait_clock wa251_recovery_hold,,0,0,5,0,0,26
+c32b4ac4,1944-11,10,Warszawa,RPO,wa251_wait_started wa251_rising_recorded wa251_wait_clock,,0,0,6,0,0,26
+c32b4ac4,1944-12,10,Warszawa,RPO,wa251_wait_started wa251_rising_recorded wa251_wait_clock,,0,0,6,0,0,26
+c32b4ac4,1945-01,10,Warszawa,RPO,wa251_wait_started wa251_rising_recorded wa251_wait_clock,,0,0,11,0,0,26
+c32b4ac4,1945-02,10,Warszawa,SOV,wa251_wait_started wa251_rising_recorded wa251_wait_clock,wa268_vistula_diagnosed wa21_vistula_active wa267_vistula_try1 wa267_vistula_running wa267_vistula_active,6,0,5,0,0,26
+c32b4ac4,1945-03,10,Warszawa,SOV,wa251_wait_started wa251_rising_recorded wa251_wait_clock,wa267_vistula_rest wa268_vistula_diagnosed wa267_vistula_try1,17,0,3,0,0,26
+c32b4ac4,1945-04,10,Warszawa,SOV,wa251_wait_started wa251_rising_recorded wa251_wait_clock,wa267_vistula_rest wa268_vistula_diagnosed wa267_vistula_try1 wa267_vistula_try2,0,0,0,0,0,26
+c32b4ac4,1945-05,10,Warszawa,SOV,wa251_wait_started wa251_rising_recorded wa251_wait_clock,wa21_berlin_active wa268_vistula_diagnosed wa21_vistula_active wa267_vistula_try1 wa267_vistula_try2 wa267_vistula_running wa267_vistula_active wa268_berlin_diagnosed wa267_berlin_try1 wa267_berlin_running wa267_berlin_active wa273_vistula_fallback wa273_vistula_target_66 wa267_vistula_try3,0,0,0,0,0,26
+db2642d8,1944-04,10,Warszawa,RPO,,,0,0,0,0,0,26
+db2642d8,1944-05,10,Warszawa,RPO,,,0,0,0,0,0,26
+db2642d8,1944-06,10,Warszawa,RPO,,,0,0,0,0,0,26
+db2642d8,1944-07,10,Warszawa,RPO,,,0,0,0,0,0,26
+db2642d8,1944-08,10,Warszawa,RPO,,,0,0,0,0,0,26
+db2642d8,1944-09,10,Warszawa,RPO,,,0,0,0,0,0,26
+db2642d8,1944-10,10,Warszawa,RPO,,,0,0,0,0,0,26
+db2642d8,1944-11,10,Warszawa,POL,wa251_live_pocket wa251_rising_recorded wa251_rising_site,,0,0,0,0,0,26
+db2642d8,1944-12,10,Warszawa,RPO,wa251_recovery_hold wa251_rising_recorded,,0,0,0,0,0,26
+db2642d8,1945-01,10,Warszawa,RPO,wa251_recovery_hold wa251_rising_recorded,,0,0,0,0,0,26
+db2642d8,1945-02,10,Warszawa,SOV,wa251_rising_recorded,wa267_vistula_active wa267_vistula_try1 wa268_vistula_diagnosed wa267_vistula_running wa21_vistula_active,1,0,0,0,0,26
+db2642d8,1945-03,10,Warszawa,SOV,wa251_rising_recorded,wa267_vistula_try1 wa268_vistula_diagnosed wa267_vistula_try2 wa267_vistula_running wa267_vistula_active wa21_vistula_active,0,0,0,0,0,26
+dba96710,1944-04,10,Warszawa,RPO,,,0,0,0,0,0,27
+dba96710,1944-05,10,Warszawa,RPO,,,0,0,0,0,0,27
+dba96710,1944-06,10,Warszawa,RPO,,,0,0,0,0,0,27
+dba96710,1944-07,10,Warszawa,RPO,,,0,0,0,0,0,27
+dba96710,1944-08,10,Warszawa,RPO,,,0,0,0,0,0,27
+dba96710,1944-09,10,Warszawa,RPO,wa251_live_pocket wa251_rising_recorded wa251_rising_site,,0,1,3,0,0,27
+dba96710,1944-10,10,Warszawa,RPO,wa251_recovery_hold wa251_rising_recorded,,0,0,0,0,0,27
+dba96710,1944-11,10,Warszawa,RPO,wa251_rising_recorded,,0,0,0,0,0,27
+dba96710,1944-12,10,Warszawa,RPO,wa251_rising_recorded,,0,0,0,0,0,27
+dba96710,1945-01,10,Warszawa,RPO,wa251_rising_recorded,,0,0,0,0,0,27
+dba96710,1945-02,10,Warszawa,RPO,wa251_rising_recorded,wa21_vistula_active wa268_vistula_diagnosed wa267_vistula_try1 wa267_vistula_running wa267_vistula_active,0,0,0,0,0,27
+dba96710,1945-03,10,Warszawa,SOV,wa251_rising_recorded,wa268_vistula_diagnosed wa267_vistula_rest wa267_vistula_try1,0,0,0,0,0,27
+dba96710,1945-04,10,Warszawa,SOV,wa251_rising_recorded,wa268_vistula_diagnosed wa267_vistula_try1 wa267_vistula_try2 wa267_vistula_rest,0,0,0,0,0,27
+e8042ccb,1944-04,10,Warszawa,RPO,,,0,0,0,0,0,26
+e8042ccb,1944-05,10,Warszawa,RPO,,,0,0,0,0,0,26
+e8042ccb,1944-06,10,Warszawa,RPO,,,0,0,0,0,0,26
+e8042ccb,1944-07,10,Warszawa,RPO,,,0,0,0,0,0,26
+e8042ccb,1944-08,10,Warszawa,RPO,,,0,0,0,0,0,26
+e8042ccb,1944-09,10,Warszawa,POL,wa251_live_pocket wa251_rising_recorded wa251_rising_site,,0,2,0,0,0,26
+e8042ccb,1944-10,10,Warszawa,POL,wa251_live_pocket wa251_rising_recorded wa251_rising_site,,0,1,0,0,0,26
+e8042ccb,1944-11,10,Warszawa,POL,wa251_live_pocket wa251_rising_recorded wa251_rising_site,,0,1,0,0,0,26
+e8042ccb,1944-12,10,Warszawa,POL,wa251_live_pocket wa251_rising_recorded,,0,0,0,0,0,26
+e8042ccb,1945-01,10,Warszawa,POL,wa251_live_pocket wa251_rising_recorded,,0,1,1,0,0,26
+e8042ccb,1945-02,10,Warszawa,SOV,wa251_rising_recorded,wa21_vistula_active wa268_vistula_diagnosed wa267_vistula_try1 wa267_vistula_running wa267_vistula_active,5,1,0,0,0,26
+e8042ccb,1945-03,10,Warszawa,SOV,wa251_rising_recorded,wa268_vistula_diagnosed wa267_vistula_try1 wa267_vistula_try2 wa267_vistula_running wa267_vistula_active wa21_vistula_active,0,0,0,0,0,26
+e8042ccb,1945-04,10,Warszawa,SOV,wa251_rising_recorded,wa267_vistula_done wa268_vistula_diagnosed wa267_vistula_try1 wa267_vistula_try2,0,0,0,0,0,26
+e8042ccb,1945-05,10,Warszawa,SOV,wa251_rising_recorded,wa267_vistula_done wa268_vistula_diagnosed wa267_vistula_try1 wa267_berlin_try1 wa267_vistula_try2 wa267_berlin_done wa268_berlin_diagnosed,0,1,0,0,0,26
+d337e49e,1936-07,10,Warszawa,POL,,,0,0,0,0,0,28
+d337e49e,1936-08,10,Warszawa,POL,,,0,0,0,0,0,28
+d337e49e,1936-09,10,Warszawa,POL,,,0,0,0,0,0,28
+d337e49e,1936-10,10,Warszawa,POL,,,0,0,0,0,0,28
+d337e49e,1936-11,10,Warszawa,POL,,,0,0,0,0,0,28
+d337e49e,1936-12,10,Warszawa,POL,,,0,0,0,0,0,28
+d337e49e,1937-01,10,Warszawa,POL,,,0,0,0,0,0,28
+d337e49e,1937-02,10,Warszawa,POL,,,0,0,0,0,0,28
+d337e49e,1937-03,10,Warszawa,POL,,,0,0,0,0,0,28
+d337e49e,1937-04,10,Warszawa,POL,,,0,0,0,0,0,28
+d337e49e,1937-05,10,Warszawa,POL,,,0,0,0,0,0,28
+d337e49e,1937-06,10,Warszawa,POL,,,0,0,0,0,0,28
+d337e49e,1937-07,10,Warszawa,POL,,,0,0,0,0,0,28
+d337e49e,1937-08,10,Warszawa,POL,,,0,0,0,0,0,28
+d337e49e,1937-09,10,Warszawa,POL,,,0,0,0,0,0,28
+d337e49e,1937-10,10,Warszawa,POL,,,0,0,0,0,0,28
+d337e49e,1937-11,10,Warszawa,POL,,,0,0,0,0,0,28
+d337e49e,1938-01,10,Warszawa,POL,,,0,0,0,0,0,28
+d337e49e,1938-03,10,Warszawa,POL,,,0,0,0,0,0,28
+d337e49e,1938-04,10,Warszawa,POL,,,0,0,0,0,0,28
+d337e49e,1938-05,10,Warszawa,POL,,,0,0,0,0,0,28
+d337e49e,1938-06,10,Warszawa,POL,,,0,0,0,0,0,28
+d337e49e,1938-07,10,Warszawa,POL,,,0,0,0,0,0,28
+d337e49e,1938-08,10,Warszawa,POL,,,0,0,0,0,0,28
+d337e49e,1938-09,10,Warszawa,POL,,,0,0,0,0,0,28
+d337e49e,1938-10,10,Warszawa,POL,,,0,0,0,0,0,28
+d337e49e,1938-11,10,Warszawa,POL,,,0,0,0,0,0,28
+d337e49e,1938-12,10,Warszawa,POL,,,0,0,0,0,0,28
+d337e49e,1939-01,10,Warszawa,POL,,,0,0,0,0,0,28
+d337e49e,1939-02,10,Warszawa,POL,,,0,0,0,0,0,28
+d337e49e,1939-03,10,Warszawa,POL,,,0,0,0,0,0,28
+d337e49e,1939-04,10,Warszawa,POL,,,0,0,0,0,0,28
+d337e49e,1939-05,10,Warszawa,POL,,,0,0,0,0,0,28
+d337e49e,1939-06,10,Warszawa,POL,,,0,0,0,0,0,28
+d337e49e,1939-07,10,Warszawa,POL,,,0,0,0,0,0,28
+d337e49e,1939-08,10,Warszawa,POL,,,0,0,0,0,0,28
+d337e49e,1939-09,10,Warszawa,POL,,,0,0,0,0,0,28
+d337e49e,1939-10,10,Warszawa,GER,,,0,0,0,0,0,28
+d337e49e,1939-11,10,Warszawa,GER,,,0,0,0,0,0,28
+d337e49e,1939-12,10,Warszawa,GER,,,0,0,0,0,0,28
+d337e49e,1940-01,10,Warszawa,GER,,,0,0,0,0,0,28
+d337e49e,1940-02,10,Warszawa,GER,,,0,0,0,0,0,28
+d337e49e,1940-03,10,Warszawa,GER,,,0,0,0,0,0,28
+d337e49e,1940-04,10,Warszawa,GER,,,0,0,0,0,0,28
+d337e49e,1940-05,10,Warszawa,GER,,,0,0,0,0,0,28
+d337e49e,1940-06,10,Warszawa,GER,,,0,0,0,0,0,28
+d337e49e,1940-07,10,Warszawa,GER,,,0,0,0,0,0,28
+d337e49e,1940-08,10,Warszawa,GER,,,0,0,0,0,0,28
+d337e49e,1940-09,10,Warszawa,GER,,,0,0,0,0,0,28
+d337e49e,1940-10,10,Warszawa,GER,,,0,0,0,0,0,28
+d337e49e,1940-11,10,Warszawa,GER,,,0,0,0,0,0,28
+d337e49e,1940-12,10,Warszawa,GER,,,0,0,0,0,0,28
+d337e49e,1941-01,10,Warszawa,GER,,,0,0,0,0,0,28
+d337e49e,1941-02,10,Warszawa,RPO,,,0,0,0,0,0,28
+d337e49e,1941-03,10,Warszawa,RPO,,,0,0,0,0,0,28
+d337e49e,1941-04,10,Warszawa,RPO,,,0,0,0,0,0,28
+d337e49e,1941-05,10,Warszawa,RPO,,,0,0,0,0,0,28
+d337e49e,1941-06,10,Warszawa,RPO,,,0,0,0,0,0,28
+d337e49e,1941-07,10,Warszawa,RPO,,,0,0,0,0,0,28
+d337e49e,1941-08,10,Warszawa,RPO,,,0,0,0,0,0,28
+d337e49e,1941-09,10,Warszawa,RPO,,,0,0,0,0,0,28
+d337e49e,1941-10,10,Warszawa,RPO,,,0,0,0,0,0,28
+d337e49e,1941-11,10,Warszawa,RPO,,,0,0,0,0,0,28
+d337e49e,1942-01,10,Warszawa,RPO,,,0,0,0,0,0,28
+d337e49e,1942-02,10,Warszawa,RPO,,,0,0,0,0,0,28
+d337e49e,1942-03,10,Warszawa,RPO,,,0,0,0,0,0,28
+d337e49e,1942-04,10,Warszawa,RPO,,,0,0,0,0,0,28
+d337e49e,1942-05,10,Warszawa,RPO,,,0,0,0,0,0,28
+d337e49e,1942-06,10,Warszawa,RPO,,,0,0,0,0,0,28
+d337e49e,1942-07,10,Warszawa,RPO,,,0,0,0,0,0,28
+d337e49e,1942-08,10,Warszawa,RPO,,,0,0,0,0,0,28
+d337e49e,1942-09,10,Warszawa,RPO,,,0,0,0,0,0,28
+d337e49e,1942-10,10,Warszawa,RPO,,,0,0,0,0,0,28
+d337e49e,1942-11,10,Warszawa,RPO,,,0,0,0,0,0,28
+d337e49e,1942-12,10,Warszawa,RPO,,,0,0,0,0,0,28
+d337e49e,1943-01,10,Warszawa,RPO,,,0,0,0,0,0,28
+d337e49e,1943-02,10,Warszawa,RPO,,,0,0,0,0,0,28
+d337e49e,1943-04,10,Warszawa,RPO,,,0,0,0,0,0,28
+d337e49e,1943-05,10,Warszawa,RPO,,,0,0,0,0,0,28
+d337e49e,1943-06,10,Warszawa,RPO,,,0,0,0,0,0,28
+d337e49e,1943-07,10,Warszawa,RPO,,,0,0,0,0,0,28
+d337e49e,1943-08,10,Warszawa,RPO,,,0,0,0,0,0,28
+d337e49e,1943-09,10,Warszawa,RPO,,,0,0,0,0,0,28
+d337e49e,1943-10,10,Warszawa,RPO,,,0,0,0,0,0,28
+d337e49e,1943-11,10,Warszawa,RPO,wa251_wait_started wa251_pre_hold,,0,0,0,0,0,28
+d337e49e,1943-12,10,Warszawa,RPO,wa251_wait_started wa251_pre_hold,,0,0,0,0,0,28
+d337e49e,1944-01,10,Warszawa,RPO,wa251_wait_started wa251_pre_hold,,0,0,0,0,0,28
+d337e49e,1944-02,10,Warszawa,RPO,wa251_wait_started wa251_pre_hold,,0,0,0,0,0,28
+d337e49e,1944-03,10,Warszawa,RPO,wa251_wait_started wa251_pre_hold,,0,0,0,0,0,28
+d337e49e,1944-04,10,Warszawa,RPO,wa251_wait_started wa251_pre_hold,,0,0,0,0,0,28
+d337e49e,1944-05,10,Warszawa,RPO,wa251_wait_started wa251_pre_hold,,0,0,0,0,0,28
+d337e49e,1944-06,10,Warszawa,RPO,wa251_wait_started wa251_pre_hold,,0,0,0,0,0,28
+d337e49e,1944-07,10,Warszawa,RPO,wa251_wait_started wa251_pre_hold,,0,0,0,0,0,28
+d337e49e,1944-08,10,Warszawa,RPO,wa251_wait_started wa251_pre_hold wa251_wait_clock,,0,0,0,0,0,28
+d337e49e,1944-09,10,Warszawa,POL,wa251_rising_recorded wa251_rising_site wa251_live_pocket,,0,1,3,0,0,28
+d337e49e,1944-10,10,Warszawa,POL,wa251_rising_recorded wa251_rising_site wa251_live_pocket,,0,1,3,0,0,28
+d337e49e,1944-11,10,Warszawa,POL,wa251_rising_recorded,,0,1,3,0,0,28
+d337e49e,1944-12,10,Warszawa,POL,wa251_rising_recorded,,1,1,0,0,0,28
+d337e49e,1945-01,10,Warszawa,POL,wa251_rising_recorded,,0,1,0,0,0,28
+d337e49e,1945-02,10,Warszawa,POL,wa251_rising_recorded,,0,1,0,0,0,28
+d337e49e,1945-03,10,Warszawa,POL,wa251_rising_recorded,,0,1,0,0,0,28
+f3660cb3,1936-08,10,Warszawa,POL,,,0,0,0,0,0,28
+f3660cb3,1936-09,10,Warszawa,POL,,,0,0,0,0,0,28
+f3660cb3,1936-10,10,Warszawa,POL,,,0,0,0,0,0,28
+f3660cb3,1936-11,10,Warszawa,POL,,,0,0,0,0,0,28
+f3660cb3,1936-12,10,Warszawa,POL,,,0,0,0,0,0,28
+f3660cb3,1937-01,10,Warszawa,POL,,,0,0,0,0,0,28
+f3660cb3,1937-02,10,Warszawa,POL,,,0,0,0,0,0,28
+f3660cb3,1937-03,10,Warszawa,POL,,,0,0,0,0,0,28
+f3660cb3,1937-04,10,Warszawa,POL,,,0,0,0,0,0,28
+f3660cb3,1937-05,10,Warszawa,POL,,,0,0,0,0,0,28
+f3660cb3,1937-07,10,Warszawa,POL,,,0,0,0,0,0,28
+f3660cb3,1937-08,10,Warszawa,POL,,,0,0,0,0,0,28
+f3660cb3,1937-09,10,Warszawa,POL,,,0,0,0,0,0,28
+f3660cb3,1937-10,10,Warszawa,POL,,,0,0,0,0,0,28
+f3660cb3,1937-11,10,Warszawa,POL,,,0,0,0,0,0,28
+f3660cb3,1937-12,10,Warszawa,POL,,,0,0,0,0,0,28
+f3660cb3,1938-01,10,Warszawa,POL,,,0,0,0,0,0,28
+f3660cb3,1938-02,10,Warszawa,POL,,,0,0,0,0,0,28
+f3660cb3,1938-03,10,Warszawa,POL,,,0,0,0,0,0,28
+f3660cb3,1938-04,10,Warszawa,POL,,,0,0,0,0,0,28
+f3660cb3,1938-05,10,Warszawa,POL,,,0,0,0,0,0,28
+f3660cb3,1938-06,10,Warszawa,POL,,,0,0,0,0,0,28
+f3660cb3,1938-07,10,Warszawa,POL,,,0,0,0,0,0,28
+f3660cb3,1938-08,10,Warszawa,POL,,,0,0,0,0,0,28
+f3660cb3,1938-09,10,Warszawa,POL,,,0,0,0,0,0,28
+f3660cb3,1938-10,10,Warszawa,POL,,,0,0,0,0,0,28
+f3660cb3,1938-12,10,Warszawa,POL,,,0,0,0,0,0,28
+f3660cb3,1939-01,10,Warszawa,POL,,,0,0,0,0,0,28
+f3660cb3,1939-02,10,Warszawa,POL,,,0,0,0,0,0,28
+f3660cb3,1939-03,10,Warszawa,POL,,,0,0,0,0,0,28
+f3660cb3,1939-04,10,Warszawa,POL,,,0,0,0,0,0,28
+f3660cb3,1939-05,10,Warszawa,POL,,,0,0,0,0,0,28
+f3660cb3,1939-06,10,Warszawa,POL,,,0,0,0,0,0,28
+f3660cb3,1939-07,10,Warszawa,POL,,,0,0,0,0,0,28
+f3660cb3,1939-08,10,Warszawa,POL,,,0,0,0,0,0,28
+f3660cb3,1939-09,10,Warszawa,POL,,,0,0,0,0,0,28
+f3660cb3,1939-10,10,Warszawa,GER,,,0,0,0,0,0,28
+f3660cb3,1939-11,10,Warszawa,GER,,,0,0,0,0,0,28
+f3660cb3,1939-12,10,Warszawa,GER,,,0,0,0,0,0,28
+f3660cb3,1940-01,10,Warszawa,GER,,,0,0,0,0,0,28
+f3660cb3,1940-02,10,Warszawa,GER,,,0,0,0,0,0,28
+f3660cb3,1940-03,10,Warszawa,GER,,,0,0,0,0,0,28
+f3660cb3,1940-06,10,Warszawa,GER,,,0,0,0,0,0,28
+f3660cb3,1940-07,10,Warszawa,GER,,,0,0,0,0,0,28
+f3660cb3,1940-08,10,Warszawa,GER,,,0,0,0,0,0,28
+f3660cb3,1940-09,10,Warszawa,GER,,,0,0,0,0,0,28
+f3660cb3,1940-10,10,Warszawa,GER,,,0,0,0,0,0,28
+f3660cb3,1940-11,10,Warszawa,GER,,,0,0,0,0,0,28
+f3660cb3,1940-12,10,Warszawa,GER,,,0,0,0,0,0,28
+f3660cb3,1941-01,10,Warszawa,GER,,,0,0,0,0,0,28
+f3660cb3,1941-02,10,Warszawa,GER,,,0,0,0,0,0,28
+f3660cb3,1941-03,10,Warszawa,RPO,,,0,0,0,0,0,28
+f3660cb3,1941-04,10,Warszawa,RPO,,,0,0,0,0,0,28
+f3660cb3,1941-05,10,Warszawa,RPO,,,0,0,0,0,0,28
+f3660cb3,1941-06,10,Warszawa,RPO,,,0,0,0,0,0,28
+f3660cb3,1941-07,10,Warszawa,RPO,,,0,0,0,0,0,28
+f3660cb3,1941-08,10,Warszawa,RPO,,,0,0,0,0,0,28
+f3660cb3,1941-09,10,Warszawa,RPO,,,0,0,0,0,0,28
+f3660cb3,1941-10,10,Warszawa,RPO,,,0,0,0,0,0,28
+f3660cb3,1941-11,10,Warszawa,RPO,,,0,0,0,0,0,28
+f3660cb3,1941-12,10,Warszawa,RPO,,,0,0,0,0,0,28
+f3660cb3,1942-01,10,Warszawa,RPO,,,0,0,0,0,0,28
+f3660cb3,1942-02,10,Warszawa,RPO,,,0,0,0,0,0,28
+f3660cb3,1942-03,10,Warszawa,RPO,,,0,0,0,0,0,28
+f3660cb3,1942-04,10,Warszawa,RPO,,,0,0,0,0,0,28
+f3660cb3,1942-05,10,Warszawa,RPO,,,0,0,0,0,0,28
+f3660cb3,1942-06,10,Warszawa,RPO,,,0,0,0,0,0,28
+f3660cb3,1942-07,10,Warszawa,RPO,,,0,0,0,0,0,28
+f3660cb3,1942-08,10,Warszawa,RPO,,,0,0,0,0,0,28
+f3660cb3,1942-09,10,Warszawa,RPO,,,0,0,0,0,0,28
+f3660cb3,1942-10,10,Warszawa,RPO,,,0,0,0,0,0,28
+f3660cb3,1942-11,10,Warszawa,RPO,,,0,0,0,0,0,28
+f3660cb3,1942-12,10,Warszawa,RPO,,,0,0,0,0,0,28
+f3660cb3,1943-01,10,Warszawa,RPO,,,0,0,0,0,0,28
+f3660cb3,1943-02,10,Warszawa,RPO,,,0,0,0,0,0,28
+f3660cb3,1943-03,10,Warszawa,RPO,,,0,0,0,0,0,28
+f3660cb3,1943-04,10,Warszawa,RPO,,,0,0,0,0,0,28
+f3660cb3,1943-06,10,Warszawa,RPO,,,0,0,0,0,0,28
+f3660cb3,1943-07,10,Warszawa,RPO,,,0,0,0,0,0,28
+f3660cb3,1943-08,10,Warszawa,RPO,,,0,0,0,0,0,28
+f3660cb3,1943-09,10,Warszawa,RPO,,,0,0,0,0,0,28
+f3660cb3,1943-11,10,Warszawa,RPO,,,0,0,0,0,0,28
+f3660cb3,1943-12,10,Warszawa,RPO,,,0,0,0,0,0,28
+f3660cb3,1944-01,10,Warszawa,RPO,,,0,0,0,0,0,28
+f3660cb3,1944-02,10,Warszawa,RPO,,,0,0,0,0,0,28
+f3660cb3,1944-03,10,Warszawa,RPO,,,0,0,0,0,0,28
+f3660cb3,1944-04,10,Warszawa,RPO,,,0,0,0,0,0,28
+f3660cb3,1944-05,10,Warszawa,RPO,,,0,0,0,0,0,28
+f3660cb3,1944-06,10,Warszawa,RPO,,,0,0,0,0,0,28
+f3660cb3,1944-07,10,Warszawa,RPO,,,0,0,0,0,0,28
+f3660cb3,1944-08,10,Warszawa,RPO,,,0,0,0,0,0,28
+f3660cb3,1944-09,10,Warszawa,RPO,,,0,0,0,0,0,28
+f3660cb3,1944-10,10,Warszawa,POL,wa251_live_pocket wa251_rising_recorded wa251_rising_site,,0,1,0,0,0,28
+f3660cb3,1944-12,10,Warszawa,RPO,wa251_recovery_hold wa251_rising_recorded,,0,0,0,0,0,28
+f3660cb3,1945-01,10,Warszawa,SOV,wa251_rising_recorded,,8,0,0,0,0,28
+f3660cb3,1945-02,10,Warszawa,SOV,wa251_rising_recorded,wa267_vistula_done wa267_vistula_try1,0,0,0,0,0,28
+f3660cb3,1945-03,10,Warszawa,SOV,wa251_rising_recorded,wa267_vistula_done wa267_vistula_try1,0,0,0,0,0,28
+aa6780c9,1936-08,10,Warszawa,POL,,,0,0,0,0,0,28
+aa6780c9,1936-09,10,Warszawa,POL,,,0,0,0,0,0,28
+aa6780c9,1936-10,10,Warszawa,POL,,,0,0,0,0,0,28
+aa6780c9,1936-11,10,Warszawa,POL,,,0,0,0,0,0,28
+aa6780c9,1936-12,10,Warszawa,POL,,,0,0,0,0,0,28
+aa6780c9,1937-01,10,Warszawa,POL,,,0,0,0,0,0,28
+aa6780c9,1937-02,10,Warszawa,POL,,,0,0,0,0,0,28
+aa6780c9,1937-03,10,Warszawa,POL,,,0,0,0,0,0,28
+aa6780c9,1937-04,10,Warszawa,POL,,,0,0,0,0,0,28
+aa6780c9,1937-05,10,Warszawa,POL,,,0,0,0,0,0,28
+aa6780c9,1937-06,10,Warszawa,POL,,,0,0,0,0,0,28
+aa6780c9,1937-07,10,Warszawa,POL,,,0,0,0,0,0,28
+aa6780c9,1937-08,10,Warszawa,POL,,,0,0,0,0,0,28
+aa6780c9,1937-09,10,Warszawa,POL,,,0,0,0,0,0,28
+aa6780c9,1937-10,10,Warszawa,POL,,,0,0,0,0,0,28
+aa6780c9,1937-11,10,Warszawa,POL,,,0,0,0,0,0,28
+aa6780c9,1938-01,10,Warszawa,POL,,,0,0,0,0,0,28
+aa6780c9,1938-03,10,Warszawa,POL,,,0,0,0,0,0,28
+aa6780c9,1938-04,10,Warszawa,POL,,,0,0,0,0,0,28
+aa6780c9,1938-05,10,Warszawa,POL,,,0,0,0,0,0,28
+aa6780c9,1938-06,10,Warszawa,POL,,,0,0,0,0,0,28
+aa6780c9,1938-07,10,Warszawa,POL,,,0,0,0,0,0,28
+aa6780c9,1938-08,10,Warszawa,POL,,,0,0,0,0,0,28
+aa6780c9,1938-09,10,Warszawa,POL,,,0,0,0,0,0,28
+aa6780c9,1938-10,10,Warszawa,POL,,,0,0,0,0,0,28
+aa6780c9,1938-11,10,Warszawa,POL,,,0,0,0,0,0,28
+aa6780c9,1938-12,10,Warszawa,POL,,,0,0,0,0,0,28
+aa6780c9,1939-01,10,Warszawa,POL,,,0,0,0,0,0,28
+aa6780c9,1939-02,10,Warszawa,POL,,,0,0,0,0,0,28
+aa6780c9,1939-03,10,Warszawa,POL,,,0,0,0,0,0,28
+aa6780c9,1939-04,10,Warszawa,POL,,,0,0,0,0,0,28
+aa6780c9,1939-05,10,Warszawa,POL,,,0,0,0,0,0,28
+aa6780c9,1939-06,10,Warszawa,POL,,,0,0,0,0,0,28
+aa6780c9,1939-07,10,Warszawa,POL,,,0,0,0,0,0,28
+aa6780c9,1939-08,10,Warszawa,POL,,,0,0,0,0,0,28
+aa6780c9,1939-09,10,Warszawa,POL,,,0,0,0,0,0,28
+aa6780c9,1939-10,10,Warszawa,GER,,,0,0,0,0,0,28
+aa6780c9,1939-11,10,Warszawa,GER,,,0,0,0,0,0,28
+aa6780c9,1939-12,10,Warszawa,GER,,,0,0,0,0,0,28
+aa6780c9,1940-01,10,Warszawa,GER,,,0,0,0,0,0,28
+aa6780c9,1940-03,10,Warszawa,GER,,,0,0,0,0,0,28
+aa6780c9,1940-04,10,Warszawa,GER,,,0,0,0,0,0,28
+aa6780c9,1940-05,10,Warszawa,GER,,,0,0,0,0,0,28
+aa6780c9,1940-06,10,Warszawa,GER,,,0,0,0,0,0,28
+aa6780c9,1940-07,10,Warszawa,GER,,,0,0,0,0,0,28
+aa6780c9,1940-08,10,Warszawa,GER,,,0,0,0,0,0,28
+aa6780c9,1940-09,10,Warszawa,GER,,,0,0,0,0,0,28
+aa6780c9,1940-11,10,Warszawa,GER,,,0,0,0,0,0,28
+aa6780c9,1940-12,10,Warszawa,GER,,,0,0,0,0,0,28
+aa6780c9,1941-01,10,Warszawa,GER,,,0,0,0,0,0,28
+aa6780c9,1941-02,10,Warszawa,RPO,,,0,0,0,0,0,28
+aa6780c9,1941-03,10,Warszawa,RPO,,,0,0,0,0,0,28
+aa6780c9,1941-04,10,Warszawa,RPO,,,0,0,0,0,0,28
+aa6780c9,1941-05,10,Warszawa,RPO,,,0,0,0,0,0,28
+aa6780c9,1941-06,10,Warszawa,RPO,,,0,0,0,0,0,28
+aa6780c9,1941-07,10,Warszawa,RPO,,,0,0,0,0,0,28
+aa6780c9,1941-08,10,Warszawa,RPO,,,0,0,0,0,0,28
+aa6780c9,1941-09,10,Warszawa,RPO,,,0,0,0,0,0,28
+aa6780c9,1941-10,10,Warszawa,RPO,,,0,0,0,0,0,28
+aa6780c9,1941-11,10,Warszawa,RPO,,,0,0,0,0,0,28
+aa6780c9,1941-12,10,Warszawa,RPO,,,0,0,0,0,0,28
+aa6780c9,1942-01,10,Warszawa,RPO,,,0,0,0,0,0,28
+aa6780c9,1942-02,10,Warszawa,RPO,,,0,0,0,0,0,28
+aa6780c9,1942-03,10,Warszawa,RPO,,,0,0,0,0,0,28
+aa6780c9,1942-04,10,Warszawa,RPO,,,0,0,0,0,0,28
+aa6780c9,1942-05,10,Warszawa,RPO,,,0,0,0,0,0,28
+aa6780c9,1942-06,10,Warszawa,RPO,,,0,0,0,0,0,28
+aa6780c9,1942-07,10,Warszawa,RPO,,,0,0,0,0,0,28
+aa6780c9,1942-08,10,Warszawa,RPO,,,0,0,0,0,0,28
+aa6780c9,1942-09,10,Warszawa,RPO,,,0,0,0,0,0,28
+aa6780c9,1942-10,10,Warszawa,RPO,,,0,0,0,0,0,28
+aa6780c9,1942-11,10,Warszawa,RPO,,,0,0,0,0,0,28
+aa6780c9,1943-01,10,Warszawa,RPO,,,0,0,0,0,0,28
+aa6780c9,1943-02,10,Warszawa,RPO,,,0,0,0,0,0,28
+aa6780c9,1943-03,10,Warszawa,RPO,,,0,0,0,0,0,28
+aa6780c9,1943-04,10,Warszawa,RPO,,,0,0,0,0,0,28
+aa6780c9,1943-05,10,Warszawa,RPO,,,0,0,0,0,0,28
+aa6780c9,1943-06,10,Warszawa,RPO,,,0,0,0,0,0,28
+aa6780c9,1943-07,10,Warszawa,RPO,,,0,0,0,0,0,28
+aa6780c9,1943-08,10,Warszawa,RPO,,,0,0,0,0,0,28
+aa6780c9,1943-09,10,Warszawa,RPO,,,0,0,0,0,0,28
+aa6780c9,1943-10,10,Warszawa,RPO,,,0,0,0,0,0,28
+aa6780c9,1943-11,10,Warszawa,RPO,,,0,0,0,0,0,28
+aa6780c9,1943-12,10,Warszawa,RPO,,,0,0,0,0,0,28
+aa6780c9,1944-01,10,Warszawa,RPO,,,0,0,0,0,0,28
+aa6780c9,1944-02,10,Warszawa,RPO,,,0,0,0,0,0,28
+aa6780c9,1944-03,10,Warszawa,RPO,,,0,0,0,0,0,28
+aa6780c9,1944-04,10,Warszawa,RPO,,,0,0,0,0,0,28
+aa6780c9,1944-05,10,Warszawa,RPO,,,0,0,0,0,0,28
+aa6780c9,1944-07,10,Warszawa,RPO,,,0,0,0,0,0,28
+aa6780c9,1944-08,10,Warszawa,RPO,,,0,0,0,0,0,28
+aa6780c9,1944-09,10,Warszawa,RPO,wa251_recovery_hold wa251_rising_recorded,,0,0,0,0,0,28
+aa6780c9,1944-10,10,Warszawa,RPO,wa251_recovery_hold wa251_rising_recorded,,0,0,0,0,0,28
+aa6780c9,1944-12,10,Warszawa,SOV,wa251_rising_recorded,,0,0,0,0,0,28
+aa6780c9,1945-01,10,Warszawa,SOV,wa251_rising_recorded,,0,0,0,0,0,28
+aa6780c9,1945-02,10,Warszawa,SOV,wa251_rising_recorded,,0,0,0,0,0,28
+aa6780c9,1945-03,10,Warszawa,SOV,wa251_rising_recorded,,0,0,0,0,0,28
+120fd4cb,1936-08,10,Warszawa,POL,,,0,0,0,0,0,28
+120fd4cb,1936-09,10,Warszawa,POL,,,0,0,0,0,0,28
+120fd4cb,1936-10,10,Warszawa,POL,,,0,0,0,0,0,28
+120fd4cb,1936-11,10,Warszawa,POL,,,0,0,0,0,0,28
+120fd4cb,1936-12,10,Warszawa,POL,,,0,0,0,0,0,28
+120fd4cb,1937-01,10,Warszawa,POL,,,0,0,0,0,0,28
+120fd4cb,1937-02,10,Warszawa,POL,,,0,0,0,0,0,28
+120fd4cb,1937-03,10,Warszawa,POL,,,0,0,0,0,0,28
+120fd4cb,1937-04,10,Warszawa,POL,,,0,0,0,0,0,28
+120fd4cb,1937-05,10,Warszawa,POL,,,0,0,0,0,0,28
+120fd4cb,1937-07,10,Warszawa,POL,,,0,0,0,0,0,28
+120fd4cb,1937-08,10,Warszawa,POL,,,0,0,0,0,0,28
+120fd4cb,1937-09,10,Warszawa,POL,,,0,0,0,0,0,28
+120fd4cb,1937-10,10,Warszawa,POL,,,0,0,0,0,0,28
+120fd4cb,1937-11,10,Warszawa,POL,,,0,0,0,0,0,28
+120fd4cb,1937-12,10,Warszawa,POL,,,0,0,0,0,0,28
+120fd4cb,1938-01,10,Warszawa,POL,,,0,0,0,0,0,28
+120fd4cb,1938-02,10,Warszawa,POL,,,0,0,0,0,0,28
+120fd4cb,1938-03,10,Warszawa,POL,,,0,0,0,0,0,28
+120fd4cb,1938-04,10,Warszawa,POL,,,0,0,0,0,0,28
+120fd4cb,1938-05,10,Warszawa,POL,,,0,0,0,0,0,28
+120fd4cb,1938-06,10,Warszawa,POL,,,0,0,0,0,0,28
+120fd4cb,1938-07,10,Warszawa,POL,,,0,0,0,0,0,28
+120fd4cb,1938-08,10,Warszawa,POL,,,0,0,0,0,0,28
+120fd4cb,1938-09,10,Warszawa,POL,,,0,0,0,0,0,28
+120fd4cb,1938-11,10,Warszawa,POL,,,0,0,0,0,0,28
+120fd4cb,1938-12,10,Warszawa,POL,,,0,0,0,0,0,28
+120fd4cb,1939-01,10,Warszawa,POL,,,0,0,0,0,0,28
+120fd4cb,1939-02,10,Warszawa,POL,,,0,0,0,0,0,28
+120fd4cb,1939-03,10,Warszawa,POL,,,0,0,0,0,0,28
+120fd4cb,1939-04,10,Warszawa,POL,,,0,0,0,0,0,28
+120fd4cb,1939-05,10,Warszawa,POL,,,0,0,0,0,0,28
+120fd4cb,1939-06,10,Warszawa,POL,,,0,0,0,0,0,28
+120fd4cb,1939-07,10,Warszawa,POL,,,0,0,0,0,0,28
+120fd4cb,1939-08,10,Warszawa,POL,,,0,0,0,0,0,28
+120fd4cb,1939-09,10,Warszawa,POL,,,0,0,0,0,0,28
+120fd4cb,1939-10,10,Warszawa,GER,,,0,0,0,0,0,28
+120fd4cb,1939-11,10,Warszawa,GER,,,0,0,0,0,0,28
+120fd4cb,1939-12,10,Warszawa,GER,,,0,0,0,0,0,28
+120fd4cb,1940-01,10,Warszawa,GER,,,0,0,0,0,0,28
+120fd4cb,1940-03,10,Warszawa,GER,,,0,0,0,0,0,28
+120fd4cb,1940-04,10,Warszawa,GER,,,0,0,0,0,0,28
+120fd4cb,1940-05,10,Warszawa,GER,,,0,0,0,0,0,28
+120fd4cb,1940-06,10,Warszawa,GER,,,0,0,0,0,0,28
+120fd4cb,1940-07,10,Warszawa,GER,,,0,0,0,0,0,28
+120fd4cb,1940-08,10,Warszawa,GER,,,0,0,0,0,0,28
+120fd4cb,1940-10,10,Warszawa,GER,,,0,0,0,0,0,28
+120fd4cb,1940-11,10,Warszawa,GER,,,0,0,0,0,0,28
+120fd4cb,1940-12,10,Warszawa,GER,,,0,0,0,0,0,28
+120fd4cb,1941-01,10,Warszawa,GER,,,0,0,0,0,0,28
+120fd4cb,1941-02,10,Warszawa,RPO,,,0,0,0,0,0,28
+120fd4cb,1941-03,10,Warszawa,RPO,,,0,0,0,0,0,28
+120fd4cb,1941-04,10,Warszawa,RPO,,,0,0,0,0,0,28
+120fd4cb,1941-05,10,Warszawa,RPO,,,0,0,0,0,0,28
+120fd4cb,1941-06,10,Warszawa,RPO,,,0,0,0,0,0,28
+120fd4cb,1941-07,10,Warszawa,RPO,,,0,0,0,0,0,28
+120fd4cb,1941-08,10,Warszawa,RPO,,,0,0,0,0,0,28
+120fd4cb,1941-09,10,Warszawa,RPO,,,0,0,0,0,0,28
+120fd4cb,1941-10,10,Warszawa,RPO,,,0,0,0,0,0,28
+120fd4cb,1941-11,10,Warszawa,RPO,,,0,0,0,0,0,28
+120fd4cb,1942-01,10,Warszawa,RPO,,,0,0,0,0,0,28
+120fd4cb,1942-02,10,Warszawa,RPO,,,0,0,0,0,0,28
+120fd4cb,1942-03,10,Warszawa,RPO,,,0,0,0,0,0,28
+120fd4cb,1942-04,10,Warszawa,RPO,,,0,0,0,0,0,28
+120fd4cb,1942-05,10,Warszawa,RPO,,,0,0,0,0,0,28
+120fd4cb,1942-06,10,Warszawa,RPO,,,0,0,0,0,0,28
+120fd4cb,1942-07,10,Warszawa,RPO,,,0,0,0,0,0,28
+120fd4cb,1942-08,10,Warszawa,RPO,,,0,0,0,0,0,28
+120fd4cb,1942-09,10,Warszawa,RPO,,,0,0,0,0,0,28
+120fd4cb,1942-10,10,Warszawa,RPO,,,0,0,0,0,0,28
+120fd4cb,1942-11,10,Warszawa,RPO,,,0,0,0,0,0,28
+120fd4cb,1942-12,10,Warszawa,RPO,,,0,0,0,0,0,28
+120fd4cb,1943-01,10,Warszawa,RPO,,,0,0,0,0,0,28
+120fd4cb,1943-02,10,Warszawa,RPO,,,0,0,0,0,0,28
+120fd4cb,1943-03,10,Warszawa,RPO,,,0,0,0,0,0,28
+120fd4cb,1943-04,10,Warszawa,RPO,,,0,0,0,0,0,28
+120fd4cb,1943-05,10,Warszawa,RPO,,,0,0,0,0,0,28
+120fd4cb,1943-06,10,Warszawa,RPO,,,0,0,0,0,0,28
+120fd4cb,1943-07,10,Warszawa,RPO,,,0,0,0,0,0,28
+120fd4cb,1943-08,10,Warszawa,RPO,,,0,0,0,0,0,28
+120fd4cb,1943-09,10,Warszawa,RPO,,,0,0,0,0,0,28
+120fd4cb,1943-10,10,Warszawa,RPO,,,0,0,0,0,0,28
+120fd4cb,1943-11,10,Warszawa,RPO,,,0,0,0,0,0,28
+120fd4cb,1943-12,10,Warszawa,RPO,,,0,0,0,0,0,28
+120fd4cb,1944-01,10,Warszawa,RPO,,,0,0,0,0,0,28
+120fd4cb,1944-02,10,Warszawa,RPO,,,0,0,0,0,0,28
+120fd4cb,1944-03,10,Warszawa,RPO,,,0,0,1,0,0,28
+120fd4cb,1944-04,10,Warszawa,RPO,,,0,0,0,0,0,28
+120fd4cb,1944-05,10,Warszawa,RPO,,,0,0,0,0,0,28
+120fd4cb,1944-06,10,Warszawa,RPO,,,0,0,0,0,0,28
+120fd4cb,1944-07,10,Warszawa,RPO,,,0,0,0,0,0,28
+120fd4cb,1944-08,10,Warszawa,RPO,,,0,0,0,0,0,28
+120fd4cb,1944-09,10,Warszawa,RPO,,,0,0,0,0,0,28
+120fd4cb,1944-11,10,Warszawa,POL,wa251_live_pocket wa251_rising_recorded wa251_rising_site,,0,0,0,0,0,28
+120fd4cb,1944-12,10,Warszawa,POL,wa251_live_pocket wa251_rising_recorded wa251_rising_site,,0,0,0,0,0,28
+120fd4cb,1945-01,10,Warszawa,RPO,wa251_recovery_hold wa251_rising_recorded,,0,0,0,0,0,28
+120fd4cb,1945-02,10,Warszawa,RPO,wa251_recovery_hold wa251_rising_recorded,wa267_vistula_try1 wa267_vistula_running wa267_vistula_active,0,0,0,0,0,28
+120fd4cb,1945-03,10,Warszawa,SOV,wa251_rising_recorded,wa267_vistula_rest wa267_vistula_try1,0,0,2,0,0,28
+120fd4cb,1945-04,10,Warszawa,SOV,wa251_rising_recorded,wa267_vistula_done wa267_vistula_try1 wa267_vistula_try2,0,0,2,0,0,28
+120fd4cb,1945-05,10,Warszawa,SOV,wa251_rising_recorded,wa267_vistula_done wa267_vistula_try1 wa267_vistula_try2 wa267_berlin_active wa273_berlin_fallback wa273_berlin_target_63 wa267_berlin_try1 wa267_berlin_running,0,0,3,0,0,28
+120fd4cb,1945-06,10,Warszawa,SOV,wa251_rising_recorded,wa267_vistula_done wa267_berlin_rest wa267_vistula_try1 wa267_vistula_try2 wa267_berlin_try1,0,0,3,0,0,28
