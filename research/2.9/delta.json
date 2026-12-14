@@ -1,0 +1,62 @@
+{
+  "common/ai_strategy/World_Ablaze_production_air_strategies.txt": [
+    "88d159f069905c10965887877c37fac246ee41e2c925c7ec7395d53e8523ed97",
+    "864f293731f246fe56e298e5d4957e1e819ff9fa97ad04784f9da12ad90f7e8f"
+  ],
+  "common/ai_strategy/World_Ablaze_production_ground_strategies.txt": [
+    "5678a38870aade3ba0bd73f2dadbcfbf912f483c6644b2300bfe5e4642b7d651",
+    "9d60afa95078b9b1428cead0a5a40e94ab0c899833ea82604a34e7bc89d1b1db"
+  ],
+  "common/ai_strategy/zz_wa1946_underway_replenishment.txt": [
+    "2908070278a18732ad165280e094a362e2fd65ebc41e5729ed9c9ea4e902be89",
+    "5db0ac66250679244bbb8dc2e31051e14372d4d3b14137d39931c30ca4a8a38b"
+  ],
+  "common/ai_strategy/zz_wa260_western_calendar.txt": [
+    "39b2b5f29dc8b23d26f825f6b7fb94c5cc5b48f7be787a8a75441f569e904023",
+    "9d1331ebd56ab51ebc08a23d5e4fcfd643e39c452704677ec6322f5bf1808dbd"
+  ],
+  "common/ai_strategy/zz_wa262_blau_direction.txt": [
+    "6d692e3c2907214ab2aef04df2c125d2c426dc16f56b1c7f0d18c11861dd9156",
+    "dfd8435c6f808ff934bda9cb2a6429e12a5cd98e0fa8400ffb1dc3bc1b88d7a6"
+  ],
+  "common/ai_strategy/zz_wa267_soviet_operations.txt": [
+    "371c527fe3e95b60d354d454b4e5319f16b0fafca50379b0f4449f94d5b35efd",
+    "8816c3982fb403b6579542b3c803beb016beb882fe380561dd6df09529b607b7"
+  ],
+  "common/ai_strategy/zz_wa290_pilot.txt": [
+    null,
+    "4f26035f7fbe02f9048f15a11bf4935a76c8f72cde3e2d66232a63fd0a0fa7c6"
+  ],
+  "common/ai_templates/templates_USA.txt": [
+    "f24ca9aab1f2f57532ac056d2cc32fb45dac57579e340ab6dfe8136e0bf2b183",
+    "9e4878950441ad1ef4ea92bbbdee19fa7dd139fea1c5476e0c9a86d99117837c"
+  ],
+  "common/on_actions/wa240_operations.txt": [
+    "c4e553f2feb52818207b5598d374a3a765484453bb5ec9f98636779e63ceaa7a",
+    "b422f57c08a37201ba2fb686a8b088770b015a4bee6000c9287c77d3ea7d2f4b"
+  ],
+  "common/on_actions/zz_wa290_pilot.txt": [
+    null,
+    "dad1082e1a62eb203dc45894d9f5261c276c3bd86224202334d6d1a427400d39"
+  ],
+  "common/on_actions/zz_wa292_control.txt": [
+    "729831172e26668779712851a5a7507c3ad403b74ab12559fa6f4817f626b23c",
+    "fa6b326341e2708ebbcf9d2477eade2bc04bca8a72dca99b6436840161e16cc6"
+  ],
+  "common/scripted_effects/WA_production_strategy_effects.txt": [
+    "6f1ea30dc91e6d749b47bf683c292d8b32b4c6d0efa3d2aa7277d80c392d836a",
+    "b404a71c4220eed4052fbaa5443acecd8cb5f8c3abf8f2890cad65d7f538d119"
+  ],
+  "common/scripted_triggers/zz_wa290_pilot.txt": [
+    null,
+    "55e55c0e5a02d26aa2a8295dfa16bfb2c4d8574d1b82b89b8de84dade0700342"
+  ],
+  "descriptor.mod": [
+    "e27780a798d89f7c67262719e26cc56b2d0752fea2c3a00f4b699426f5d1f194",
+    "ce71cc2bcb313243126ebc3a18b3c367b533f9283b0058e79bac464603e940fc"
+  ],
+  "events/wa_usa_events.txt": [
+    "bba05ebf99a1acc815e8acedaaa4941945be780535012d9ee4a8cc5f5fb36dde",
+    "fca4823d351d4cbd0060824b5b717bd9f602e76a592c68cfd249e6c00a4ce292"
+  ]
+}

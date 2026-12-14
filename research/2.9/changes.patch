@@ -1,0 +1,412 @@
+--- a/common/ai_strategy/World_Ablaze_production_air_strategies.txt
++++ b/common/ai_strategy/World_Ablaze_production_air_strategies.txt
+@@ -661,6 +661,11 @@
+ 		original_tag = USA
+ 	}
+ 	enable = {
++        NOT = { AND = {
++            is_ai = yes is_historical_focus_on = yes has_war_with = JAP
++            has_navy_size = { archetype = ship_hull_carrier size > 30 }
++            check_variable = { num_deployed_planes_with_type@cv_small_fighter_airframe < 2100 }
++        } }
+ 		OR = {
+ 			has_tech = usa_cv_fighter_3
+ 			has_tech = usa_cv_fighter_ad_tech_3
+--- a/common/ai_strategy/World_Ablaze_production_ground_strategies.txt
++++ b/common/ai_strategy/World_Ablaze_production_ground_strategies.txt
+@@ -968,7 +968,7 @@
+ wa270_USA_medium_series = {
+     allowed = { original_tag = USA }
+     enable = {
+-        is_ai = yes has_war = yes has_capitulated = no
++        is_ai = yes is_historical_focus_on = no has_war = yes has_capitulated = no
+         date > 1941.12.31 date < 1944.1.1
+         num_of_military_factories > 479
+         has_template = "US Medium Tank Division"
+@@ -976,6 +976,18 @@
+     }
+     abort_when_not_enabled = yes
+     ai_strategy = { type = equipment_production_min_factories_archetype id = medium_tank_chassis value = 18 }
++}
++wa290_USA_medium_series = {
++    allowed = { original_tag = USA }
++    enable = {
++        is_ai = yes is_historical_focus_on = yes has_war = yes has_capitulated = no
++        date > 1941.12.31 date < 1944.1.1
++        num_of_military_factories > 399
++        has_template = "US Medium Tank Division"
++        NOT = { has_equipment = { medium_tank_chassis > 2100 } }
++    }
++    abort_when_not_enabled = yes
++    ai_strategy = { type = equipment_production_min_factories_archetype id = medium_tank_chassis value = 22 }
+ }
+ 
+ WA_USA_ground_production_strategy_very_late = {
+--- a/common/ai_strategy/zz_wa1946_underway_replenishment.txt
++++ b/common/ai_strategy/zz_wa1946_underway_replenishment.txt
+@@ -4,6 +4,7 @@
+         has_tech = wa1946_underway_replenishment
+         has_war_with = JAP
+         num_of_naval_factories > 15
++        wa290_uk_convoy_relief = no
+         OR = {
+             AND = { tag = USA has_equipment = { convoy < 1500 } }
+             AND = { tag = ENG has_equipment = { convoy < 750 } }
+--- a/common/ai_strategy/zz_wa260_western_calendar.txt
++++ b/common/ai_strategy/zz_wa260_western_calendar.txt
+@@ -18,7 +18,7 @@
+     enable = { has_war_with = GER date > 1944.6.5 OR = { original_tag = ENG is_in_faction_with = ENG } 855 = { controller = { OR = { tag = ROOT is_in_faction_with = ROOT } } } date > 1945.2.7 date < 1945.3.22 }
+     abort_when_not_enabled = yes
+     ai_strategy = { type = front_control state = 57 state = 799 state = 55 ordertype = front priority = 700 execution_type = balanced execute_order = yes manual_attack = no }
+-    ai_strategy = { type = front_unit_request state = 57 state = 799 state = 55 value = 24 }
++    ai_strategy = { type = front_unit_request state = 57 state = 799 state = 55 value = 27 }
+ }
+ 
+ wa260_west_final = {
+--- a/common/ai_strategy/zz_wa262_blau_direction.txt
++++ b/common/ai_strategy/zz_wa262_blau_direction.txt
+@@ -35,7 +35,7 @@
+ 
+ wa262_ger_stalingrad_main_effort = {
+     allowed = { original_tag = GER is_ai = yes is_historical_focus_on = yes }
+-    enable = { has_war_with = SOV date > 1942.6.27 date < 1942.11.19 OR = { has_decision = GER_fall_blau has_country_flag = wa230_ger_blau_active } NOT = { fuel_ratio < 0.03 } NOT = { has_full_control_of_state = 217 } }
++    enable = { has_war_with = SOV date > 1942.6.27 date < 1942.11.19 OR = { has_decision = GER_fall_blau has_country_flag = wa230_ger_blau_active } NOT = { fuel_ratio < 0.03 } NOT = { has_full_control_of_state = 217 } OR = { 218 = { controller = { OR = { tag = GER is_in_faction_with = GER is_subject_of = GER } } } 217 = { OR = { any_neighbor_state = { controller = { OR = { tag = GER is_in_faction_with = GER is_subject_of = GER } } } GER = { divisions_in_state = { state = 217 size > 0 } } } } } }
+     abort_when_not_enabled = yes
+     ai_strategy = { type = front_unit_request state = 217 state = 238 state = 265 value = 100 }
+     ai_strategy = { type = force_concentration_target_weight state = 217 value = 150 }
+--- a/common/ai_strategy/zz_wa267_soviet_operations.txt
++++ b/common/ai_strategy/zz_wa267_soviet_operations.txt
+@@ -1110,10 +1110,10 @@
+  allowed = { original_tag = SOV is_ai = yes is_historical_focus_on = yes }
+  enable = { has_war_with = GER NOT = { date < 1945.3.26 } date < 1945.4.16 wa273_berlin_primary_ready = yes }
+  abort_when_not_enabled = yes
+- ai_strategy = { type = front_unit_request state = 64 value = 43 }
+- ai_strategy = { type = front_unit_request state = 996 value = 43 }
+- ai_strategy = { type = front_unit_request state = 810 value = 43 }
+- ai_strategy = { type = front_unit_request state = 804 value = 43 }
++ ai_strategy = { type = front_unit_request state = 64 value = 33 }
++ ai_strategy = { type = front_unit_request state = 996 value = 33 }
++ ai_strategy = { type = front_unit_request state = 810 value = 33 }
++ ai_strategy = { type = front_unit_request state = 804 value = 33 }
+ }
+ 
+ wa267_sov_prague = {
+--- /dev/null
++++ b/common/ai_strategy/zz_wa290_pilot.txt
+@@ -0,0 +1,95 @@
++wa290_usa_armor_queue = {
++ allowed = { original_tag = USA is_ai = yes is_historical_focus_on = yes }
++ enable = {
++  wa280_usa_armor_ready = yes
++  has_army_size = { type = armor size < 22 }
++  NOT = { AND = { has_war_with = JAP has_completed_focus = USA_synthetic_rubber_program has_country_flag = { flag = USA_synthetic_rubber_program_started days < 100 } } }
++ }
++ abort_when_not_enabled = yes
++ ai_strategy = { type = build_army id = armor value = 14 }
++}
++wa290_usa_marines_queue = {
++ allowed = { original_tag = USA is_ai = yes is_historical_focus_on = yes }
++ enable = {
++  has_war_with = JAP has_capitulated = no has_country_flag = wa290_usmc_set
++  has_template = "WA USMC Amphibious Division" has_manpower > 300000
++  has_equipment = { amphibious_mechanized_equipment > 449 }
++  has_equipment = { support_equipment > 2000 }
++  has_equipment = { motorized_equipment > 1000 }
++  date < 1945.1.1
++  NOT = { has_idea = USA_homeland_defense }
++ }
++ abort_when_not_enabled = yes
++ ai_strategy = { type = build_army id = marines value = 8 }
++}
++
++wa290_usa_central_pacific = {
++ allowed = { original_tag = USA is_ai = yes is_historical_focus_on = yes }
++ enable = {
++  wa240_pacific_transport = yes controls_state = 629
++  has_country_flag = wa290_usmc_set has_equipment = { convoy > 149 }
++  OR = { wa240_target_633 = yes wa240_target_646 = yes }
++  NOT = { has_idea = USA_homeland_defense }
++ }
++ abort_when_not_enabled = yes
++ ai_strategy = { type = front_unit_request state = 629 value = 18 }
++}
++
++wa290_ger_blau_218 = {
++ allowed = { original_tag = GER is_ai = yes is_historical_focus_on = yes }
++ enable = {
++  has_war_with = SOV date > 1942.6.27 date < 1942.11.19
++  OR = { has_decision = GER_fall_blau has_country_flag = wa230_ger_blau_active }
++  NOT = { fuel_ratio < 0.03 }
++  218 = { OR = { any_neighbor_state = { controller = { OR = { tag = GER is_in_faction_with = GER is_subject_of = GER } } } GER = { divisions_in_state = { state = 218 size > 0 } } } } 218 = { controller = { has_war_with = GER } }
++ }
++ abort_when_not_enabled = yes
++ ai_strategy = { type = front_unit_request state = 218 value = 48 }
++ ai_strategy = { type = force_concentration_target_weight state = 218 value = 65 }
++ ai_strategy = { type = front_control state = 218 ordertype = front priority = 1550 execution_type = balanced execute_order = yes manual_attack = yes }
++}
++
++wa290_ger_blau_227 = {
++ allowed = { original_tag = GER is_ai = yes is_historical_focus_on = yes }
++ enable = {
++  has_war_with = SOV date > 1942.6.27 date < 1942.11.19
++  OR = { has_decision = GER_fall_blau has_country_flag = wa230_ger_blau_active }
++  NOT = { fuel_ratio < 0.03 }
++  227 = { OR = { any_neighbor_state = { controller = { OR = { tag = GER is_in_faction_with = GER is_subject_of = GER } } } GER = { divisions_in_state = { state = 227 size > 0 } } } } 227 = { controller = { has_war_with = GER } } NOT = { 218 = { OR = { any_neighbor_state = { controller = { OR = { tag = GER is_in_faction_with = GER is_subject_of = GER } } } GER = { divisions_in_state = { state = 218 size > 0 } } } } } NOT = { 218 = { controller = { OR = { tag = GER is_in_faction_with = GER is_subject_of = GER } } } }
++ }
++ abort_when_not_enabled = yes
++ ai_strategy = { type = front_unit_request state = 227 value = 48 }
++ ai_strategy = { type = force_concentration_target_weight state = 227 value = 65 }
++ ai_strategy = { type = front_control state = 227 ordertype = front priority = 1550 execution_type = balanced execute_order = yes manual_attack = yes }
++}
++
++wa290_sov_oder_regroup = {
++ allowed = { original_tag = SOV is_ai = yes is_historical_focus_on = yes }
++ enable = {
++  has_war_with = GER date > 1945.1.11 date < 1945.3.1
++  wa240_berlin_contact = yes NOT = { has_country_flag = wa21_berlin_active }
++  64 = { controller = { has_war_with = SOV } }
++ }
++ abort_when_not_enabled = yes
++ ai_strategy = { type = front_control state = 64 ordertype = front priority = 1610 execution_type = careful execute_order = yes manual_attack = yes }
++}
++
++wa290_sov_air_mix = {
++ allowed = { original_tag = SOV is_ai = yes is_historical_focus_on = yes }
++ enable = {
++  has_war_with = GER date > 1943.12.31 date < 1945.1.1
++  controls_state = 219 has_capitulated = no num_of_military_factories > 599
++  has_equipment = { medium_tank_chassis > 3000 } has_equipment = { motorized_equipment > 5000 }
++  NOT = { check_variable = { resource@aluminium < 0 } }
++ }
++ abort_when_not_enabled = yes
++ ai_strategy = { type = air_factory_balance value = 5 }
++}
++
++wa290_uk_convoy_floor = {
++ allowed = { original_tag = ENG }
++ enable = { wa290_uk_convoy_relief = yes }
++ abort_when_not_enabled = yes
++ ai_strategy = { type = equipment_production_min_factories_archetype id = convoy value = 8 }
++ ai_strategy = { type = equipment_production_factor id = convoy value = 40 }
++}
+--- a/common/ai_templates/templates_USA.txt
++++ b/common/ai_templates/templates_USA.txt
+@@ -649,6 +649,7 @@
+ 
+ 		upgrade_prio = {
+ 			factor = 2
++			modifier = { factor = 0 has_country_flag = wa290_usmc_set }
+ 
+ 			modifier = {
+ 				factor = 1
+@@ -677,6 +678,16 @@
+ 			}
+ 		}
+ 	}
++    marine_pacific_USA = {
++        upgrade_prio = {
++            factor = 2
++            modifier = { factor = 0 NOT = { has_country_flag = wa290_usmc_set } }
++        }
++        target_template = {
++            support = { engineer = 1 motorized_logistics_company = 1 }
++            regiments = { amphibious_mechanized = 8 }
++        }
++    }
+ }
+ 
+ paratroopers_USA = {
+--- a/common/on_actions/wa240_operations.txt
++++ b/common/on_actions/wa240_operations.txt
+@@ -151,7 +151,7 @@
+                 set_country_flag = { flag = wa292_saipan_window value = 1 days = 84 }
+                 set_country_flag = { flag = wa292_marshalls_window value = 1 days = 168 }
+             }
+-            set_country_flag = { flag = wa240_axis_646 days = 9 }
++            if = { limit = { NOT = { has_country_flag = wa240_axis_646 } } set_country_flag = wa240_axis_646 }
+             clr_country_flag = wa240_axis_528
+             clr_country_flag = wa240_axis_526
+             clr_country_flag = wa240_axis_645
+@@ -160,7 +160,7 @@
+         }
+         else_if = { limit = { is_ai = yes is_historical_focus_on = yes wa240_pacific_transport = yes wa240_ready_633 = yes }
+             if = { limit = { NOT = { has_country_flag = wa240_axis_633 } } log = "WA292 USA selected Marshalls" }
+-            set_country_flag = { flag = wa240_axis_633 days = 9 }
++            if = { limit = { NOT = { has_country_flag = wa240_axis_633 } } set_country_flag = wa240_axis_633 }
+             clr_country_flag = wa240_axis_528
+             clr_country_flag = wa240_axis_526
+             clr_country_flag = wa240_axis_645
+--- /dev/null
++++ b/common/on_actions/zz_wa290_pilot.txt
+@@ -0,0 +1,62 @@
++on_actions = {
++ on_monthly_USA = { effect = {
++  if = {
++   limit = {
++    original_tag = USA is_ai = yes is_historical_focus_on = yes
++    date > 1941.12.31 has_war_with = JAP has_tech = usa_amphibious_1 has_capitulated = no
++    NOT = { has_country_flag = wa290_usmc_set }
++    NOT = { has_template = "US Marine Division" }
++    NOT = { has_template = "WA USMC Amphibious Division" }
++   }
++   division_template = {
++    name = "WA USMC Amphibious Division"
++    priority = 2 division_names_group = USA_MAR_01
++    regiments = {
++     amphibious_mechanized = { x = 0 y = 0 }
++     amphibious_mechanized = { x = 0 y = 1 }
++     amphibious_mechanized = { x = 0 y = 2 }
++     amphibious_mechanized = { x = 0 y = 3 }
++     amphibious_mechanized = { x = 1 y = 0 }
++     amphibious_mechanized = { x = 1 y = 1 }
++     amphibious_mechanized = { x = 1 y = 2 }
++     amphibious_mechanized = { x = 1 y = 3 }
++    }
++    support = { engineer = { x = 0 y = 0 } motorized_logistics_company = { x = 0 y = 1 } }
++   }
++   if = {
++    limit = { has_template = "WA USMC Amphibious Division" }
++    set_country_flag = wa290_usmc_set
++    log = "WA290 USA USMC template registered"
++   }
++  }
++  if = { limit = { wa280_usa_armor_ready = yes } log = "WA290 USA reserve gate open" }
++  if = { limit = { has_country_flag = wa290_usmc_set has_equipment = { amphibious_mechanized_equipment > 449 } } log = "WA290 USA LVT reserve ready" }
++  if = { limit = { has_tech = wa1946_underway_replenishment has_war_with = JAP }
++   if = { limit = { has_equipment = { convoy < 1500 } } log = "WA290 USA underway tech convoy below threshold" }
++   else = { log = "WA290 USA underway tech convoy reserve OK" }
++  }
++ } }
++ on_monthly_ENG = { effect = {
++  if = { limit = { has_tech = wa1946_underway_replenishment has_war_with = JAP }
++   if = { limit = { has_equipment = { convoy < 750 } } log = "WA290 ENG underway tech convoy below threshold" }
++   else = { log = "WA290 ENG underway tech convoy reserve OK" }
++  }
++  if = { limit = { has_war = yes } log = "WA290 ENG chromium=[?resource@chromium] steel=[?resource@steel]" }
++  if = { limit = { wa290_uk_convoy_relief = yes } log = "WA290 ENG convoy floor 8" }
++ } }
++ on_monthly_SOV = { effect = {
++  if = { limit = { has_war_with = GER } log = "WA290 SOV stability=[?stability] support=[?war_support]" }
++  if = { limit = { wa240_berlin_contact = yes has_war_with = GER } log = "WA290 SOV Berlin contact" }
++ } }
++ on_monthly_GER = { effect = {
++  if = { limit = { has_war_with = SOV date > 1942.5.31 date < 1942.12.1 }
++   if = { limit = { controls_province = 9417 } log = "WA290 GER Rostov province" }
++   if = { limit = { controls_state = 218 } log = "WA290 GER Rostov state" }
++   if = { limit = { controls_state = 217 } log = "WA290 GER Stalingrad state" }
++   if = { limit = { fuel_ratio < 0.03 } log = "WA290 GER low fuel" }
++  }
++ } }
++ on_monthly_JAP = { effect = {
++  if = { limit = { has_war = yes check_variable = { resource@steel < 0 } } log = "WA290 JAP steel=[?resource@steel] exports=[?resource_exported@steel]" }
++ } }
++}
+--- a/common/on_actions/zz_wa292_control.txt
++++ b/common/on_actions/zz_wa292_control.txt
+@@ -41,7 +41,7 @@
+    }
+   }
+   if = {
+-   limit = { has_war_with = GER date > 1941.12.31 has_capitulated = no
++   limit = { OR = { is_ai = no is_historical_focus_on = no } has_war_with = GER date > 1941.12.31 has_capitulated = no
+     # Reuse the 23 one-time loss allowances. Never pay on recapture.
+     OR = {
+      AND = { date < 1943.1.1 has_stability < 0.50 }
+@@ -61,5 +61,21 @@
+    else = { set_country_flag = { flag = wa292_recovery_wait days = 27 value = 1 } }
+    log = "WA292 SOV stability recovery remaining=[?wa292_stability_budget]"
+   }
++  else_if = {
++   limit = {
++    is_ai = yes is_historical_focus_on = yes has_war_with = GER has_capitulated = no
++    date > 1941.12.31 date < 1946.1.1
++    has_country_flag = holds_moscow controls_state = 219 controls_province = 6380
++    NOT = { has_country_flag = wa292_recovery_wait }
++    has_variable = wa292_stability_budget check_variable = { wa292_stability_budget > 0 }
++    OR = { wa290_due_stability = yes wa290_due_war_support = yes }
++   }
++   log = "WA290 SOV before budget=[?wa292_stability_budget] stability=[?stability] support=[?war_support]"
++   if = { limit = { wa290_due_stability = yes } add_stability = 0.01 log = "WA290 SOV stability +1" }
++   if = { limit = { wa290_due_war_support = yes } add_war_support = 0.01 log = "WA290 SOV support +1" }
++   subtract_from_variable = { wa292_stability_budget = 1 }
++   set_country_flag = { flag = wa292_recovery_wait days = 28 value = 1 }
++   log = "WA290 SOV after budget=[?wa292_stability_budget] stability=[?stability] support=[?war_support]"
++  }
+  } }
+ }
+--- a/common/scripted_effects/WA_production_strategy_effects.txt
++++ b/common/scripted_effects/WA_production_strategy_effects.txt
+@@ -949,7 +949,10 @@
+                                 check_variable = { num_deployed_planes_with_type@cv_small_fighter_airframe < 1200 }
+                                 AND = {
+                                     is_ai = yes has_navy_size = { archetype = ship_hull_carrier size > 30 }
+-                                    check_variable = { num_deployed_planes_with_type@cv_small_fighter_airframe < 1800 }
++                                    OR = {
++                                        check_variable = { num_deployed_planes_with_type@cv_small_fighter_airframe < 1800 }
++                                        AND = { is_historical_focus_on = yes has_war_with = JAP check_variable = { num_deployed_planes_with_type@cv_small_fighter_airframe < 2100 } }
++                                    }
+                                 }
+                             }
+ 						}
+--- /dev/null
++++ b/common/scripted_triggers/zz_wa290_pilot.txt
+@@ -0,0 +1,23 @@
++wa290_due_stability = {
++ OR = {
++  AND = { date > 1941.12.31 has_stability < 0.40  }
++  AND = { date > 1942.12.31 has_stability < 0.55 OR = { controls_state = 217 controls_state = 202 } }
++  AND = { date > 1943.12.31 has_stability < 0.70 controls_state = 217 controls_state = 202 }
++  AND = { date > 1944.12.31 has_stability < 0.85 controls_state = 217 controls_state = 202 controls_state = 195 }
++ }
++}
++wa290_due_war_support = {
++ OR = {
++  AND = { date > 1941.12.31 has_war_support < 0.55  }
++  AND = { date > 1942.12.31 has_war_support < 0.68 OR = { controls_state = 217 controls_state = 202 } }
++  AND = { date > 1943.12.31 has_war_support < 0.82 controls_state = 217 controls_state = 202 }
++  AND = { date > 1944.12.31 has_war_support < 0.95 controls_state = 217 controls_state = 202 controls_state = 195 }
++ }
++}
++
++wa290_uk_convoy_relief = {
++ tag = ENG is_ai = yes is_historical_focus_on = yes has_capitulated = no
++ has_tech = wa1946_underway_replenishment has_war_with = JAP num_of_naval_factories > 25
++ has_equipment = { convoy < 750 }
++ check_variable = { resource@chromium < -4 } check_variable = { resource@steel > 2 }
++}
+--- a/descriptor.mod
++++ b/descriptor.mod
+@@ -1,5 +1,5 @@
+-name="World Ablaze — 1946 Cutoff 2.8"
+-version="2.8.0"
++name="World Ablaze — 1946 Cutoff 2.9 RC1"
++version="2.9.0"
+ supported_version="1.19.*"
+ dependencies={ "World Ablaze (9.6)" }
+ tags={ "Balance" "Technologies" }
+--- a/events/wa_usa_events.txt
++++ b/events/wa_usa_events.txt
+@@ -610,12 +610,15 @@
+ 				medium_tank_destroyer = { x = 1 y = 4 }
+ 			}
+ 		}
++		if = {
++			limit = { NOT = { AND = { is_ai = yes is_historical_focus_on = yes } } }
+ 		capital_scope = {
+ 			create_unit = {
+ 				division = "division_template = \"US Modern Tank Division\" start_experience_factor = 0.3 start_equipment_factor = 0.1"
+ 				owner = USA
+ 				count = 1
+ 			}
++		}
+ 		}
+ 	}
+ 
+@@ -7580,6 +7583,7 @@
+ 	fire_only_once = yes
+ 
+ 	trigger = {
++		is_historical_focus_on = no # WA290: no free late batch in historical AI games
+ 		tag = USA
+ 		is_ai = yes
+ 		num_of_controlled_states > 14
