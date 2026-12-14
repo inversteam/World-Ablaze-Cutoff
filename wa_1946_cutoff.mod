@@ -9,4 +9,4 @@ tags={
 }
 replace_path="common/special_projects"
 supported_version="1.19.*"
-path="/Users/ivankiashko/Documents/Paradox Interactive/Hearts of Iron IV/mod/wa_1946_cutoff_280"
+path="mod/wa_1946_cutoff_280"
