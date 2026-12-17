@@ -1,8 +1,8 @@
 {
-  "version": "1.12",
-  "folder": "wa_1946_cutoff_112",
-  "archive": "wa_1946_cutoff_112.zip",
-  "sha256": "9c741d78b3fee600e6a56a3e239b79bad85fb358325da48649fc5aff31724c51",
+  "version": "1.13",
+  "folder": "wa_1946_cutoff_113",
+  "archive": "wa_1946_cutoff_113.zip",
+  "sha256": "37dbce9edf99f120f12ad106a9681695935c4967512f3433771e987180f712d4",
   "launcher": "wa_1946_cutoff.mod",
-  "files": 1492
+  "files": 1497
 }
