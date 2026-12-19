@@ -1,5 +1,5 @@
-name="World Ablaze — 1946 Cutoff 1.13"
-version="1.13"
+name="World Ablaze — 1946 Cutoff 1.14"
+version="1.14"
 dependencies={
 	"World Ablaze (9.6)"
 }
@@ -9,4 +9,4 @@ tags={
 }
 replace_path="common/special_projects"
 supported_version="1.19.*"
-path="mod/wa_1946_cutoff_113"
+path="mod/wa_1946_cutoff_114"
