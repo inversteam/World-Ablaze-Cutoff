@@ -1,4 +1,4 @@
-name="World Ablaze — 1946 Cutoff 1.14"
+name="World Ablaze Rebalanced"
 version="1.14"
 dependencies={
 	"World Ablaze (9.6)"
